@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+header{
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a{
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero{
+    height: 90vh;
+    background: lightblue;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.btn{
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.about, .skills, .projects, .contact{
+    padding: 40px;
+    text-align: center;
+}
+
+.skill-box, .project-card{
+    margin: 10px auto;
+    padding: 20px;
+    width: 250px;
+    background: #f1f1f1;
+    border-radius: 8px;
+}
